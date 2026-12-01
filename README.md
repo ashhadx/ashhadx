@@ -1,55 +1,29 @@
-# Hi, I'm Ashhad 👋
+```text
+┌──────────────────────────────────────────────────────────────┐
+│                                                              │
+│   ashhadx@github:~$ whoami                                    │
+│                                                              │
+│   Ashhad                                                     │
+│   Computer Science Student | Developer in Progress           │
+│                                                              │
+├──────────────────────────────────────────────────────────────┤
+│                                                              │
+│   OS       : Windows 11 / Ubuntu (WSL)                       │
+│   College  : B.Tech CSE (AI & ML)                            │
+│   Learning : C, Python, Linux                                │
+│   Interests: AI/ML, Game Development, Software Engineering   │
+│   Editor   : Visual Studio Code                               │
+│   Status   : Building. Learning. Experimenting.              │
+│                                                              │
+└──────────────────────────────────────────────────────────────┘
+```
 
-### Computer Science Student | Aspiring Software Developer
+### `$ cat about.txt`
 
-I'm a BTech Computer Science student specialising in Artificial Intelligence and Machine Learning.
+- 🎓 First-year Computer Science student
+- 💻 Currently strengthening my programming fundamentals
+- 🐧 Exploring Linux, Git and development tools
+- 🤖 Interested in AI and Machine Learning
+- 🎮 Aspiring Game Developer
 
-I'm currently building my programming fundamentals, exploring software development, and working towards becoming a developer who can turn ideas into real projects.
-
----
-
-### About Me
-
-- 🎓 BTech CSE (AI & ML)
-- 💻 Currently learning C programming
-- 🤖 Interested in Artificial Intelligence and Machine Learning
-- 🎮 Interested in Game Development
-- 🐧 Exploring Linux and development tools
-- 🌱 Learning through practice, experimentation, and projects
-
-### Technologies & Tools
-
-**Currently Learning**
-- C
-
-**Tools**
-- Visual Studio Code
-- Git & GitHub
-- Linux
-
-**Exploring Next**
-- Python
-- Data Structures & Algorithms
-- C++
-
-### What I'm Working On
-
-- Strengthening programming fundamentals
-- Building a collection of C programming exercises
-- Learning version control with Git
-- Exploring AI/ML and game development
-
-### Projects
-
-| Project | Description |
-|---|---|
-| C Programming | Programming exercises and practical implementations |
-| StudyMate AI | Student-focused AI hackathon project |
-
-### My Philosophy
-
-> Learn the fundamentals. Build real things. Improve consistently.
-
----
-
-*Currently learning. Always building.*
+### `$ ls
